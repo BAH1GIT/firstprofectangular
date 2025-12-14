@@ -1,0 +1,20 @@
+
+<div class="apropo">
+    <h1>Apropos</h1>    
+
+<img [src]="photos()" width="100%" alt="photos   ">
+<div class="btn">
+<button type="submit" (click)="add()">ADD</button>
+<button type="submit" (click)="reset()">RESET</button>
+</div>
+<p>
+     @if(compt()==10){
+        <span class="Limite" [ngStyle]="{'color':'red'}">Stock maximale</span>
+    }
+    @if(AlertStock()){
+        <span class="Limite" >Stock Minimale</span>
+    }
+        <span class="Limite" [ngClass]="changeColor()"> {{compt()}} </span>
+</p>
+
+</div>

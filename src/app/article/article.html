@@ -1,0 +1,8 @@
+<div class="card">
+    <img [src]="photo" width="200" alt="">
+    <p>{{nom}}</p>
+    <h1>{{stock}}</h1>
+    <p>{{commentaire}}</p>
+    <input type="text" [(ngModel)]="commentaire">
+    <button (click)="dimunierStock()">Diminuer</button> <br>
+</div>  

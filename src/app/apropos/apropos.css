@@ -1,0 +1,46 @@
+.apropo{
+    padding: 10px 20px;
+}
+
+
+.btn{
+    display: flex;
+    justify-content: space-around;
+}
+h1{
+    text-align: center;
+    margin-top: 30px;
+    padding: 5px;
+    box-shadow: 5px 2px 5px  rgba(0, 0, 0, .2);
+}
+p{
+    background-color: burlywood;  
+    width: 50%;
+    height: 200px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 20px;
+}
+.Limite{
+    text-align: center;
+
+}
+span{
+border-radius: 20px;
+}
+button{
+    padding:5px 10px;
+    border: none;
+}
+.rouge{
+    color: red;
+}
+.orange{
+    color: orange;
+}
+.bleue{
+    color: blue;
+}
